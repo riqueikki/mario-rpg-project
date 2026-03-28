@@ -1,0 +1,383 @@
+/* --- CONFIGURAÇÕES GLOBAIS --- */
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #1a1a1a;
+    background-image: url('img/background.jpg');
+    background-size: cover;
+    background-attachment: fixed;
+    color: white;
+    font-family: 'Press Start 2P', cursive;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+/* --- CONTAINER PRINCIPAL (Ajustado para não sumir o fundo) --- */
+.main-container {
+    width: 95%;
+    max-width: 1200px;
+    background: rgba(0, 0, 0, 0.9);
+    padding: 40px 20px;
+    border: 4px solid #ffcc00;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 0 20px rgba(255, 204, 0, 0.5);
+}
+
+/* Logo e Títulos */
+.main-container img {
+    max-width: 300px;
+    margin-bottom: 20px;
+}
+
+h1 { font-size: 18px; color: white; margin-bottom: 10px; }
+p { font-size: 10px; margin-bottom: 20px; color: #ccc; }
+
+/* --- MENU DA INDEX (O que tinha bagunçado) --- */
+.menu-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+/* --- CONFIGURAÇÕES GLOBAIS --- */
+/* Certifique-se de que a fonte Press Start 2P está importada no topo */
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+body {
+    font-family: 'Press Start 2P', cursive;
+    /* ... suas outras regras do body ... */
+}
+
+
+/* --- O ITEM-BOX (CONTAINER) --- */
+/* O quiz deve estar dentro de um main-container */
+.main-container {
+    /* ... suas regras antigas ... */
+    background: rgba(0, 0, 0, 0.9); /* Fundo preto bem fechado */
+}
+
+
+/* --- O NOVO ESTILO DE BOTÃO SNES (REESTRUTURADO) --- */
+.btn {
+    display: block;
+    width: 100%;
+    margin-bottom: 15px; /* Espaço entre botões */
+    padding: 20px;
+    
+    /* CORES SNES: Fundo Azul Água, Texto Branco */
+    background-color: #3498db; 
+    color: white;
+    
+    /* FONTE CORRIGIDA: Mesma do resto do site */
+    font-family: 'Press Start 2P', cursive;
+    font-size: 10px; /* Tamanho confortável para leitura */
+    
+    /* BORDAS GROSSAS: Estilo 16-bits */
+    border: 4px solid white;
+    border-radius: 8px; /* Cantos levemente arredondados */
+    
+    /* SOMBRA FORTE: Para dar profundidade (efeito 3D) */
+    box-shadow: 6px 6px 0px rgba(0, 0, 0, 0.5);
+    
+    cursor: pointer;
+    transition: all 0.2s ease; /* Transição suave para o hover */
+}
+
+/* Efeito ao passar o mouse: MUDANÇA DE COR PARA AMARELO/VERMELHO */
+.btn:hover {
+    /* Transição para cores vibrantes de perigo/seleção */
+    background-color: #f1c40f; /* Amarelo Estrela */
+    color: black; /* Texto preto para contraste */
+    border-color: #e74c3c; /* Borda Vermelho Mario */
+    
+    /* Efeito de "apertar" o botão: diminui a sombra e move */
+    box-shadow: 2px 2px 0px rgba(0, 0, 0, 0.5);
+    transform: translateY(4px); /* Move levemente para baixo */
+}
+
+/* Efeito ao clicar: MUDANÇA RÁPIDA DE COR */
+.btn:active {
+    background-color: #e67e22; /* Laranja Bowser */
+    box-shadow: 0px 0px 0px; /* Sombra some no clique */
+    transform: translateY(6px); /* Afunda um pouco mais */
+}
+
+
+/* --- AJUSTE DOS SUBTÍTULOS CENTRALIZADOS --- */
+/* Isso garante que o título do Quiz fique centralizado e destacado */
+.main-container h2 {
+    color: #ffcc00; /* Amarelo Estrela */
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 16px;
+    border-bottom: 2px dashed #555;
+    padding-bottom: 10px;
+}   
+
+/* --- GALERIA DE PERSONAGENS (5 Lado a Lado) --- */
+/* --- GALERIA DE PERSONAGENS (5 Lado a Lado com Fonte Maior) --- */
+.character-gallery {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr); 
+    gap: 12px;
+    margin-top: 30px;
+    align-items: stretch; /* Faz todos os boxes terem a mesma altura da linha */
+}
+
+.char-card {
+    background: white;
+    color: black;
+    padding: 20px 12px;
+    border-radius: 10px;
+    border: 3px solid #333;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: 0.3s;
+}
+
+.char-card img {
+    width: 60px; /* Aumentei um pouco a imagem para acompanhar o texto */
+    image-rendering: pixelated;
+    margin-bottom: 15px;
+}
+
+.char-card span {
+    font-size: 13px; /* Nome do personagem um pouco maior */
+    color: #e74c3c;
+    margin-bottom: 12px;
+    font-weight: bold;
+}
+
+.char-card .desc {
+    font-size: 10px; /* Aumentado conforme solicitado para melhor leitura */
+    line-height: 1.5;
+    text-align: left;
+    margin-bottom: 15px;
+    flex-grow: 1; /* Garante que o texto preencha o box uniformemente */
+}
+
+.char-card small {
+    font-size: 9px; /* Técnica um pouco maior também */
+    color: #2980b9;
+    font-weight: bold;
+    border-top: 1px solid #eee;
+    padding-top: 8px;
+    width: 100%;
+}
+
+/* --- ESTILO DA PÁGINA DE HISTÓRIA --- */
+.info-card-story {
+    background: rgba(255, 255, 255, 0.1); /* Fundo levemente visível */
+    border: 2px solid #f1c40f;
+    border-radius: 10px;
+    padding: 30px;
+    text-align: left;
+    margin-top: 20px;
+}
+
+.info-card-story h3 {
+    color: #ffcc00;
+    font-size: 14px;
+    margin-bottom: 15px;
+    border-bottom: 1px dashed #555;
+    padding-bottom: 10px;
+}
+
+.info-card-story p {
+    font-size: 11px; /* Tamanho confortável para leitura longa */
+    line-height: 1.8;
+    color: #fff;
+    margin-bottom: 20px;
+}
+
+.info-card-story strong {
+    color: #e74c3c;
+}
+
+/* --- AJUSTE DOS SUBTÍTULOS CENTRALIZADOS --- */
+.info-card-story h3, 
+.info-card h3 { /* Isso cobre a página de história e outras páginas de info */
+    color: #ffcc00;
+    font-size: 14px;
+    margin-bottom: 15px;
+    border-bottom: 1px dashed #555;
+    padding-bottom: 10px;
+    
+    /* A MÁGICA ESTÁ AQUI */
+    text-align: center; 
+    width: 100%;
+    }
+
+    /* Ajustes para o Quiz */
+#options-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Duas colunas de botões */
+    gap: 15px;
+    margin-top: 20px;
+}
+
+#feedback-text {
+    font-size: 14px;
+    margin: 20px 0;
+    line-height: 1.6;
+}
+
+#final-score {
+    font-size: 24px;
+    color: #ffcc00;
+}
+
+/* --- CONFIGURAÇÕES DO CONTAINER PRINCIPAL (Centralização) --- */
+/* Define a altura máxima e ativa a rolagem interna */
+.table-container {
+    max-height: 480px; /* Ajusta conforme preferires */
+    overflow-y: auto;
+    border: 2px solid #ffcc00;
+    border-radius: 10px;
+    background: rgba(0, 0, 0, 0.6);
+    margin-top: 20px;
+}
+
+/* Mantém o cabeçalho visível enquanto fazes scroll */
+.enemy-table thead th {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background-color: #e74c3c;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.5);
+}
+
+/* Estilo personalizado para a barra de rolagem (opcional) */
+.table-container::-webkit-scrollbar {
+    width: 8px;
+}
+
+.table-container::-webkit-scrollbar-thumb {
+    background: #ffcc00;
+    border-radius: 4px;
+}
+
+.table-container::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+
+/* --- ESTILO DA TABELA DE INIMIGOS (Organização e Espaçamento) --- */
+.table-container {
+    width: 100%;
+    overflow-x: auto; /* Permite rolar pro lado em telas menores (celular) */
+    margin-top: 25px;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.05); /* Leve fundo para leitura */
+}
+
+.enemy-table {
+    width: 100%;
+    border-collapse: separate; /* Permite usar o gap/espaçamento */
+    border-spacing: 0; /* Começa com 0 para controlar depois */
+    color: white;
+    font-size: 10px; /* Mantém a fonte pixelada legível, mas não muito grande */
+}
+
+/* --- CABEÇALHO (Onde está "HP", "EXP", etc.) --- */
+.enemy-table th {
+    background-color: #e74c3c; /* Vermelho Mario */
+    color: white;
+    padding: 15px;
+    text-transform: uppercase;
+    border-bottom: 4px solid #ffcc00; /* Borda amarela abaixo do cabeçalho */
+    letter-spacing: 1px; /* Espaço entre as letras do título */
+    position: sticky; /* Mantém o cabeçalho fixo no topo ao rolar */
+    top: 0;
+}
+
+/* --- DADOS (As linhas de inimigos) --- */
+.enemy-table td {
+    padding: 15px; /* ESPAÇAMENTO: Aumentado para separar as palavras verticalmente e horizontalmente */
+    border-bottom: 1px solid #444; /* Linha sutil de separação */
+    text-align: center; /* Alinha os dados (HP, EXP) ao centro da coluna */
+}
+
+/* --- DESTAQUE NO NOME DO INIMIGO --- */
+.enemy-table td:first-child {
+    color: #f1c40f; /* Nome em Amarelo */
+    text-align: left; /* Alinha o nome à esquerda */
+    padding-left: 25px; /* Mais espaço na esquerda do nome */
+    font-weight: bold;
+}
+
+/* Efeito ao passar o mouse na linha */
+.enemy-table tr:hover {
+    background-color: rgba(255, 204, 0, 0.15); /* Fundo amarelo suave */
+}
+
+/* Ajuste específico para a tabela de itens */
+.enemy-table td:last-child {
+    text-align: left; /* Alinha a descrição à esquerda para facilitar a leitura */
+    padding-right: 20px;
+    font-size: 9px; /* Diminui levemente apenas a descrição se necessário */
+    line-height: 1.4; /* Dá mais espaço entre as linhas de texto */
+}
+
+/* Garante que a coluna de nomes dos itens continue em destaque */
+.enemy-table td:first-child {
+    white-space: nowrap; /* Impede que o nome do item quebre em duas linhas */
+    min-width: 120px;
+}
+
+/* Container de rolagem para as curiosidades */
+.scroll-box {
+    max-height: 500px;
+    overflow-y: auto;
+    padding: 10px;
+    margin-top: 20px;
+}
+
+/* Cada bloco de curiosidade */
+.curiosity-item {
+    background: rgba(255, 255, 255, 0.1);
+    border-left: 5px solid #ffcc00;
+    margin-bottom: 20px;
+    padding: 20px;
+    text-align: left;
+    border-radius: 0 10px 10px 0;
+    transition: transform 0.3s;
+}
+
+.curiosity-item:hover {
+    transform: scale(1.02);
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.curiosity-item h3 {
+    color: #e74c3c;
+    margin-bottom: 10px;
+    font-size: 1.2rem;
+}
+
+.curiosity-item p {
+    font-size: 0.95rem;
+    line-height: 1.5;
+    color: #eee;
+}
+
+/* Personalização da barra de rolagem (Scrollbar) */
+.scroll-box::-webkit-scrollbar {
+    width: 8px;
+}
+.scroll-box::-webkit-scrollbar-thumb {
+    background: #ffcc00;
+    border-radius: 4px;
+}

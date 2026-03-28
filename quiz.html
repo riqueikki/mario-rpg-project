@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Quiz: Desafio das 7 Estrelas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main-container">
+        <h1> QUIZ INTERATIVO 🌟</h1>
+        <p>Prove que você é um mestre de Super Mario RPG!</p>
+        
+        <div id="quiz-container">
+            <div id="question-container">
+                <h2 id="question-text">Carregando pergunta...</h2>
+                <div id="options-container" class="menu-grid">
+                    </div>
+            </div>
+
+            <div id="result-container" style="display: none;">
+                <h2 id="final-score"></h2>
+                <p id="feedback-text"></p>
+                <button onclick="location.reload()" class="btn">TENTAR NOVAMENTE</button>
+            </div>
+        </div>
+
+        <br>
+        <a href="index.html" class="back-btn"><< VOLTAR AO MENU</a>
+    </div>
+
+    <script src="quiz.js"></script>
+</body>
+</html>
